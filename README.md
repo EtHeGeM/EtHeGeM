@@ -10,7 +10,7 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## ✅ **Professional Summary**
+## **Professional Summary**
 - 2+ years of hands-on machine learning experience in real industrial and robotics settings  
 - Led embedded computer vision development for robotics and QA systems  
 - Built and deployed LLM-based applications  
@@ -19,7 +19,7 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## 💼 **Work Experience**
+## **Work Experience**
 
 ### **Ra Kalite — Artificial Intelligence Consultant**  
 **Aug 2025 – Ongoing**  
@@ -52,7 +52,7 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## 🚀 **Highlighted Projects**
+## **Highlighted Projects**
 
 ### **LLM-Based Financial Chatbot (2024)**
 - Integrated GPT, TradingView_TA, and yFinance APIs  
@@ -81,7 +81,7 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## ⚙️ **Technical Skills**
+## **Technical Skills**
 
 **Languages:** Python, C/C++, MATLAB, R, NodeJS  
 **Frameworks & Libraries:** PyTorch, TensorFlow 2, Scikit-learn, Hugging Face, OpenCV  
@@ -91,14 +91,14 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## 🎓 **Education**
+## **Education**
 **B.Sc. Mechatronics Engineering — Işık University (2021–2026)**  
 - Focus on AI, robotics, and data-driven systems  
 - Experience in Autonomous Underwater Vehicle CV & automation projects  
 
 ---
 
-## 🏆 **Achievements & Leadership**
+## **Achievements & Leadership**
 - **2nd Place — Mapin Datathon (2025)**  
 - **4th Place — Yıldız Technical University Bootcamp (2024)**  
 - **7th Place — Invent Analytics Retail Analytics Datathon**  
@@ -107,6 +107,6 @@ AI-focused software engineer specializing in machine learning, computer vision, 
 
 ---
 
-## 🌍 **Languages**
+## **Languages**
 - **English:** Professional  
 - **Turkish:** Native  
